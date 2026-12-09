@@ -1,0 +1,35 @@
+name: Formulario de Bug
+description: Reporta un fallo técnico de forma estructurada
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por tomarte el tiempo de reportar este problema.
+  - type: input
+    id: version
+    attributes:
+      label: Versión de la app
+      description: ¿Qué versión estás usando?
+      placeholder: ej. v1.2.0
+    validations:
+      required: true
+  - type: dropdown
+    id: navegador
+    attributes:
+      label: Navegador
+      options:
+        - Chrome
+        - Firefox
+        - Safari
+        - Edge
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducir
+      description: Detalla cómo podemos replicar el error.
+    validations:
+      required: true
